@@ -1,0 +1,16 @@
+id="git1"
+__pycache__/
+*.pyc
+
+venv/
+.env/
+
+logs/
+output/
+
+spark-warehouse/
+
+.idea/
+.vscode/
+
+*.crc
